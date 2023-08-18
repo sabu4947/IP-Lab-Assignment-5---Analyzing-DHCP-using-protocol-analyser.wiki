@@ -1,4 +1,3 @@
-PROCEDURE -
 
 2. Open the captured traffic file and given pcap file “dhcp” in Wireshark to answer the following questions.
 
@@ -98,6 +97,14 @@ m) What is the purpose of the DHCP release message? Does the DHCP server issue a
 ->The purpose of release message is to release the IP address assigned to the computer. The DHCP server doesn’t send an ACK receipt of client’s DHCP request.
 
 ->If the client’s DHCP message is lost then server might not know whether the client issued an release request or not . So the IP address assigned to the computer previously still remains the same.
+
+
+n) Clear the DHCP filter from your Wireshark window. Were any ARP packets sent or received during the DHCP packet-exchange period? If so, explain the purpose of those ARP packets
+
+->Cleared.Yes , we can see many ARP packets that were transferred in the pcap file since the server verifies whether the IP address which is to be allocated to the requested computer is used already by any other other computer or not.
+
+![2n](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/ac587334-138a-4b8f-9a5d-561437c04e24)
+
 
 
 
