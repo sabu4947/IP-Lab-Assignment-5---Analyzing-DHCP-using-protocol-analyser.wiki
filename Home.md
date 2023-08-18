@@ -83,8 +83,7 @@ f) A host uses DHCP to obtain an IP address, among other things. But a host’s 
 
 ->For Offer and ACK , the source IP is 172.17.18.2 and dst IP is 172.17.136.155
 
-![2f](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/e84b3ddf-1223-4fb1-8959fa0064c2c5d1)
-
+![2f](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/78ec1a91-49c6-4d4d-9051-c372afd7c085)
 
 
 
