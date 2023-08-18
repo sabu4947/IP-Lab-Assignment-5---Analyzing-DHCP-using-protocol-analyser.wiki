@@ -19,6 +19,18 @@ e) When the second “ipconfig /renew” terminates, enter the command “ipconf
 
 ![1e](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/44c099bd-68bf-41bc-b874-3390426ae8e2)
 
+
+f.)Finally, enter “ipconfig /renew” to again be allocated an IP address for your computer.
+
+->Ip address reallocated.
+
+
+g) Stop Wireshark packet capture.
+
+
+![1g](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/d6e7e5b1-9705-4f0b-901a-3a3785db6f9b)
+
+
 2. Open the captured traffic file and given pcap file “dhcp” in Wireshark to answer the following questions.
 
 a) Are DHCP messages sent over UDP or TCP?
