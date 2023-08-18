@@ -1,3 +1,23 @@
+1. Perform the following steps to capture the DHCP traffic.
+a) Begin by opening the Windows Command Prompt application. Type “ipconfig /release”.
+
+![1a](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/a0e4aa27-c9be-4dca-95a0-db7201cd540a)
+
+b) Start up the Wireshark packet sniffer. - Started...
+
+c) Now go back to the Windows Command Prompt and enter “ipconfig /renew”.
+
+![1c](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/2453a000-0b63-40f2-8ca0-4a81a0262d59)
+
+
+d.)Wait until the “ipconfig /renew” has terminated. Then enter the same command “ipconfig /renew” again 
+
+-> "ipconfig/renew has been terminated and the same command has been rentered again.
+
+e) When the second “ipconfig /renew” terminates, enter the command “ipconfig/release” to release the previously-allocated IP address to your computer.
+
+
+![1e](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/44c099bd-68bf-41bc-b874-3390426ae8e2)
 
 2. Open the captured traffic file and given pcap file “dhcp” in Wireshark to answer the following questions.
 
