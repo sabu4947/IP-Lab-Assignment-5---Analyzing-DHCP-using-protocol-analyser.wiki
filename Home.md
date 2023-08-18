@@ -40,8 +40,20 @@ e) What is the value of the Transaction-ID in each of the first four (Discover/O
 ->The transaction ID in the first four packets is “0x3e5e0ce3”.
 ->The transaction ID in the second set of DHCP messages is “0x3a5d7d9”
 
+![2e](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/3437c2d6-2832-48ad-ad90-345e042a70c0)
 
-![2e](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/4042b2eb-0fc6-4afc-914c-655bf3a8c58a)
+
+f) A host uses DHCP to obtain an IP address, among other things. But a host’s IP address is not confirmed until the end of the four-message exchange! If the IP address is not set until the end of the four-message exchange, then what values are used in the IP datagrams in the four-message exchange? For each of the four DHCP messages (Discover/Offer/Request/ACK DHCP), indicate the source and destination IP addresses that are carried in the encapsulating IP datagram.
+
+->If IP address is not set until the end of the four message exchange , then 0.0.0.0 is used as the IP in the DHCP exchange.
+
+->For Discover and Request , the source IP is 0.0.0.0 and dst IP is 255.255.255.255
+
+->For Offer and ACK , the source IP is 172.17.18.2 and dst IP is 172.17.136.155
+
+![2f](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/e84b3ddf-1223-4fb1-8959fa0064c2c5d1)
+
+
 
 
 g) What is the IP address of your DHCP server?
