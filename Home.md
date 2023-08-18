@@ -53,3 +53,53 @@ The IP address of the DHCP server is 192.168.1.1
 ![2g](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/6f8cfa5b-aba1-494e-8a0e-999b9dbfb258)
 
 
+h) What IP address is the DHCP server offering to your host in the DHCP Offer message? Indicate which DHCP message contains the offered DHCP address.
+
+The DHCP offered address is 192.168.1.101
+
+![2h](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/2765576e-6125-40ef-81f8-d4331027c40a)
+
+
+i) In the example screenshot in this assignment, there is no relay agent between the host and the DHCP server. What values in the trace indicate the absence of a relay agent? Is there a relay agent in your experiment? If so what is the IP address of the agent?
+
+->There is no Relay agent in our experiment so the value for it is 0.0.0.0
+
+
+![2i](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/94856055-9e3b-435e-845f-c87fafe0c014)
+
+
+j) Explain the purpose of the router and subnet mask lines in the DHCP offer message.
+
+-> When the DHCP server is not present in our network and if it is present in some other LAN then the DHCP DISCOVER message is sent to the router 
+   in its network. That router forwards the request packet to the network and it reaches the DHCP server in the other LAN network.
+
+
+
+![2j](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/211a29b8-8770-4819-af5f-98070e9e94f0)
+
+
+k) In the DHCP trace file, the DHCP server offers a specific IP address to the client. In the client’s response to the first server OFFER message, does the client accept this IP address? Where in the client’s RESPONSE is the client’s requested address?
+
+->The server accepted the offered IP address. The client IP requested address is mentioned in the packet as shown below.
+
+
+![2k](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/68a59d13-214b-4680-a676-2d40af0ee97b)
+
+
+l) Explain the purpose of the lease time. How long is the lease time in your experiment?
+
+->The lease time of the IP for an computer is 1 day.
+
+![2l](https://github.com/sabu4947/IP-Lab-Assignment-5---Analyzing-DHCP-using-protocol-analyser/assets/54542719/631d26c7-0b79-4473-a08b-b4fb76ce0a7d)
+
+
+m) What is the purpose of the DHCP release message? Does the DHCP server issue an acknowledgment of receipt of the client’s DHCP request? What would happen if the client’s DHCP release message is lost?
+
+->The purpose of release message is to release the IP address assigned to the computer. The DHCP server doesn’t send an ACK receipt of client’s DHCP request.
+
+->If the client’s DHCP message is lost then server might not know whether the client issued an release request or not . So the IP address assigned to the computer previously still remains the same.
+
+
+
+
+
